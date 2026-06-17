@@ -1,0 +1,47 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA population_dtset
+
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote population_dtset (66 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA case_dtset
+
+
+NOTE: Read 66 rows from population_dtset.
+NOTE: Wrote case_dtset (36 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table control_dtset created.
+NOTE: PROC SQL statement used.
+NOTE: DATA cohort_dtset_1
+
+
+NOTE: Read 36 rows from case_dtset.
+NOTE: Read 45 rows from control_dtset.
+NOTE: Wrote cohort_dtset_1 (45 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA cohort_dtset
+
+
+NOTE: Read 45 rows from cohort_dtset_1.
+NOTE: Wrote cohort_dtset (45 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cohort_dtset
+
+NOTE: PROC PRINT completed: 10 observations printed, 8 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_is_case.spec.json
+NOTE: PROC FREQ statement used.

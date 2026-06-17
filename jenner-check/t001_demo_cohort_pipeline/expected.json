@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-17T20:31:51Z",
+  "_captured_run_id": "r_019ed7482e9375908da9e2352ecb5657",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote population_dtset (66 rows, 8 columns).",
+    "NOTE: Wrote case_dtset (36 rows, 9 columns).",
+    "NOTE: Table control_dtset created.",
+    "NOTE: Wrote cohort_dtset (45 rows, 9 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

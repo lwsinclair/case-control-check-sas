@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_macro_dup_check",
+  "source_file": "source/case_control_check.sas",
+  "source_blob_sha": "b048af637d73f19614e21571cbbe983759d8f0ff",
+  "source_commit": "cb40a34cc0327f7b28f8e59f2dc1825ba958c8a9",
+  "tier": "real_data",
+  "notes": "Exercises the %case_control_check macro's duplicate-detection step (PROC SORT NODUPKEY with DUPOUT= keyed on the case primary key, then COUNT(*) of duplicates) on a sashelp.baseball cohort. Structure verbatim from the macro source."
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-17T20:32:24Z",
+  "_captured_run_id": "r_019ed748b46d77238c1660b4bcb66c06",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cohort_dtset (66 rows, 9 columns).",
+    "NOTE: Wrote _temp_dups_chk_cases (36 rows, 9 columns).",
+    "NOTE: Macro variable NUM_DUP_CASES = 0"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

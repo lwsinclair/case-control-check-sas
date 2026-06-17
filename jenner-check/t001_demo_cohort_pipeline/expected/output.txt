@@ -1,0 +1,23 @@
+
+  Obs              Name       Team  League  Division  Position  nAtBat  is_case  salary
+-----  ----------------  ---------  ------  --------  --------  ------  -------  ------
+    1  Wade Boggs        Boston     AL      E         3B           580        1    1600
+    2  Don Mattingly     New York   AL      E         1B           677        1    1975
+    3  Tony Gwynn        San Diego  NL      W         RF           642        1     740
+    4  Cal Ripken        Baltimore  AL      E         SS           627        1    1350
+    5  Rickey Henderson  New York   AL      E         LF           608        1    1670
+    6  Tim Raines        Montreal   NL      E         LF           580        1    1500
+    7  Robin Yount       Milwaukee  AL      E         CF           522        1    1000
+    8  Ryne Sandberg     Chicago    NL      E         2B           627        1     740
+    9  Keith Hernandez   New York   NL      E         1B           551        1    1800
+   10  Dale Murphy       Atlanta    NL      W         CF           614        1    1900
+
+... 35 more observations (showing 10 of 45)
+
+                                                   The FREQ Procedure
+
+                                     Cumulative    Cumulative
+is_case    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+0                  9     20.00            9        20.00
+1                 36     80.00           45       100.00

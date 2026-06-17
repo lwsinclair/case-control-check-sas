@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_demo_cohort_pipeline",
+  "source_file": "demo/SAS-demo-code.sas",
+  "source_blob_sha": "d20053e7b06a47f052c292edf71c80ee42b31b2c",
+  "source_commit": "cb40a34cc0327f7b28f8e59f2dc1825ba958c8a9",
+  "tier": "real_data",
+  "notes": "Demo's case/control cohort-construction pipeline on sashelp.baseball (population->cases->controls cross-join->cohort->PROC FREQ). %case_control_check tracking calls omitted so the bundle runs standalone; DATA/PROC SQL logic is verbatim from the owner's demo."
+}
